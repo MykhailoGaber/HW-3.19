@@ -1,0 +1,28 @@
+:root {
+  --colorTextPrimary: #010101;
+  --colorBgPrimary: #f2f2f2;
+}
+[data-theme="red"] {
+  --colorTextPrimary: #ffffff;
+  --colorBgPrimary: #b80909;
+}
+[data-theme="green"] {
+  --colorTextPrimary: #000000;
+  --colorBgPrimary: #195706;
+}
+body {
+  background-color: var(--colorBgPrimary);
+  color: var(--colorTextPrimary);
+}
+
+#validation-input {
+  border: 3px solid #bdbdbd;
+}
+
+#validation-input.valid {
+  border-color: #4caf50;
+}
+
+#validation-input.invalid {
+  border-color: #f44336;
+}
